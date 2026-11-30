@@ -1,0 +1,3 @@
+# Personal model-use preference
+
+Use GPT-6 Sol for core reasoning, architecture, difficult decisions, and final synthesis. When agent delegation and model selection are available and permitted, assign implementation, routine execution, research, and verification work to GPT-6 Luna at an appropriate low-to-high reasoning effort. Prefer the lowest effort that can reliably complete the task to conserve tokens. Keep Sol responsible for reviewing and integrating delegated results. Do not delegate when the task or higher-priority instructions disallow it. This is a preference, not a guarantee that the active chat model can change automatically.

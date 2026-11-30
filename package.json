@@ -1,0 +1,24 @@
+{
+  "name": "nikhil-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write src README.md AGENTS.md instructions.md next.config.ts package.json .github/workflows/deploy.yml",
+    "format:check": "prettier --check src README.md AGENTS.md instructions.md next.config.ts package.json .github/workflows/deploy.yml"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "prettier": "^3.10.1",
+    "typescript": "^5.9.0"
+  }
+}
